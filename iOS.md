@@ -18,8 +18,8 @@ Version 8.0 (8A218a)
 
 ### Directions to use
 
-* Press the welcome button on the homepage, which will take you to the tableview display the three features of the app.
-* Features: View Map: Shows a Map with all the notes (marked red) at the desired latitudes and longitudes.Each annotation has a button.When clicked, I gives us the route to the desired note.
+* Press the welcome button on the homepage, which will take you to the tableview displaying the three features of the app.
+* Features: View Map: Shows a Map with all the notes having custom annotations at the desired latitudes and longitudes.Each annotation has a button.When clicked, I gives us the route to the desired note.
 * Post Note: As soon as we press this button..keyboard pops out enabling us to write the title and the subject.Press the (POST IT!) button in the navigation bar in order to post the note at the desired location and other button at the right of navigation bar is used to disable the keyboard.
 * Speak: Speech to Text feature with which notes can be posted. 
 * View in Air:This feature enables us to view the notes in AR.It tracks all the notes nearby(marked with green dots).The note in the air has got label denoting the tile of our note followed by the distance.
